@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+test_build/
+release/
+onair_universal.py.backup-before-license

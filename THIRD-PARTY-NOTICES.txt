@@ -1,0 +1,92 @@
+﻿# Third-Party Notices
+## ON AIR Universal
+
+Copyright (c) 2026 Summit Lab DIY.
+
+This application includes third-party software components. Their respective licenses and copyright notices are acknowledged below.
+
+## 1. Pystray
+
+- Component: pystray
+- Version: 0.19.5
+- License: GNU Lesser General Public License v3.0 (LGPL-3.0)
+- Project: https://github.com/moses-palmer/pystray
+
+The Pystray source files and original license documents must accompany the application distribution.
+
+License documents:
+- THIRD-PARTY-LICENSES/pystray/COPYING
+- THIRD-PARTY-LICENSES/pystray/COPYING.LGPL
+
+Pystray is distributed under its own license, independently of the license governing ON AIR Universal.
+
+## 2. Bleak
+
+- Component: bleak
+- Version: 3.1.0
+- License: MIT
+- Project: https://github.com/hbldh/bleak
+- License text: THIRD-PARTY-LICENSES/bleak-3.1.0.dist-info/LICENSE
+
+## 3. Pillow
+
+- Component: Pillow
+- Version: 13.0.0
+- License: MIT-CMU
+- Project: https://github.com/python-pillow/Pillow
+- License text: THIRD-PARTY-LICENSES/pillow-13.0.0.dist-info/LICENSE
+
+## 4. Six
+
+- Component: six
+- Version: 1.17.0
+- License: MIT
+- Project: https://github.com/benjaminp/six
+- License text: THIRD-PARTY-LICENSES/six-1.17.0.dist-info/LICENSE
+
+## 5. WinRT Python Runtime and Bindings
+
+The application includes the following components:
+
+- winrt-runtime 4.2.1
+- winrt-Windows.Devices.Bluetooth 4!10.0.28000.3231
+- winrt-Windows.Devices.Bluetooth.Advertisement 4!10.0.28000.3231
+- winrt-Windows.Devices.Bluetooth.GenericAttributeProfile 4!10.0.28000.3231
+- winrt-Windows.Devices.Enumeration 4!10.0.28000.3231
+- winrt-Windows.Devices.Radios 4!10.0.28000.3231
+- winrt-Windows.Foundation 4!10.0.28000.3231
+- winrt-Windows.Foundation.Collections 4!10.0.28000.3231
+- winrt-Windows.Storage.Streams 4!10.0.28000.3231
+
+These components are distributed under the MIT License.
+
+The original license texts are provided in the corresponding directories under THIRD-PARTY-LICENSES.
+
+## 6. PyInstaller
+
+- Component: PyInstaller
+- Version: 6.22.3
+- License: GNU General Public License v2.0 or later, with the PyInstaller Bootloader Exception
+- Project: https://github.com/pyinstaller/pyinstaller
+
+The application distribution includes PyInstaller bootloader and loader components, including the pyimod modules.
+
+The Bootloader Exception permits linking or embedding compiled bootloader and related files into other programs and distributing those combinations without restrictions arising from those files, subject to the terms in the original PyInstaller license.
+
+The distribution also includes PyInstaller runtime hooks licensed under the Apache License, Version 2.0.
+
+The complete original PyInstaller license document, including the applicable license texts and exceptions, is provided in:
+
+THIRD-PARTY-LICENSES/PyInstaller/COPYING.txt
+
+## 7. Application License
+
+ON AIR Universal is licensed under the European Union Public Licence, version 1.2 or, at the user's option, any later version (EUPL-1.2-or-later).
+
+See the LICENSE file distributed with the application for the full license text.
+
+---
+
+This notice identifies third-party components included in the application distribution. Each component remains subject to its own license terms.
+
+The inclusion of third-party components does not change their respective copyright ownership or license conditions.
